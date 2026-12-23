@@ -1,0 +1,53 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Fundamentos de Cálculo e Geometria",
+    "section": "",
+    "text": "Apresentação\nEste material foi desenvolvido pelo corpo docente do GGM-IME para o curso Fundamentos de Cálculo e Geometria oferecido pela UFF.\nA proposta é oferecer um material claro, acessível e interativo para um público com nível de conhecimento heterogêneo de pré-cálculo e geometria analítica, visando atender as necessidades tanto daqueles que já tem domínio dos tópicos abordados, quanto daqueles que, pelos mais diversos motivos, desconhecem boa parte do conteúdo do ensino médio.\nO material foi pensado para priorizar o foco, a retenção de conhecimento e a redução da carga cognitiva desnecessária, permitindo um estudo mais eficiente e prazeroso.\nOs tópicos foram organizados em uma progressão lógica e coerente, favorecendo a construção de conhecimento de forma gradual, partindo de conceitos intuitivos e avançando para formalizações matemáticas, sempre com o suporte de exemplos, applets interativos e exercícios.\nCada lição busca trabalhar uma ideia principal por vez, seguindo, sempre que possível, a estrutura:\n\nObjetivo\nPré-requisitos\nIdeia central intuitiva\nFormalização\nInterpretação algébrica e geométrica\nExemplos gradativos resolvidos\nApplet guiado\nErros comuns\nExercícios com ajuda\nExercícios de fixação\n\nRecomenda-se abordar os conteúdos na ordem apresentada. Lendo atentamente as orientações e explorando os applets.",
+    "crumbs": [
+      "Acessibilidade",
+      "Apresentação"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html",
+    "href": "acessibilidade.html",
+    "title": "Acessibilidade",
+    "section": "",
+    "text": "Para mover os pontos e mudar os valores dos applets\nO site começa com a apresentação mais enxuta. Quem precisa de outro modo de ler ou de manipular os applets escolhe nas opções, disponíveis em qualquer página, no ícone  do alto da tela ou na primeira parada da tecla Tab. As escolhas valem na hora, para todas as páginas, e ficam guardadas neste navegador.",
+    "crumbs": [
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html#para-mover-os-pontos-e-mudar-os-valores-dos-applets",
+    "href": "acessibilidade.html#para-mover-os-pontos-e-mudar-os-valores-dos-applets",
+    "title": "Acessibilidade",
+    "section": "",
+    "text": "Opção\nO que muda\n\n\n\n\nTeclado (sempre disponível)\nTab escolhe um ponto, uma figura móvel ou uma faixa de valores; as setas movem o ponto ou a figura, ou mudam o valor.\n\n\nTocar no ponto e depois no destino\nNão é preciso arrastar: um toque escolhe o ponto, e o toque seguinte diz para onde ele vai. A página continua rolando normalmente.\n\n\nCampos para digitar os pontos e os valores\nAbaixo de cada applet aparecem as coordenadas de cada ponto livre ou restrito; ao lado de cada faixa de valores, o valor dela. Dá para digitar (com vírgula ou ponto, e também frações como 3/2 e ângulos como pi/6) ou ajustar com os triângulos ▲ e ▼ ao lado do campo, ou com as setas do teclado.\n\n\nPontos maiores e mais fáceis de pegar\nOs pontos crescem, e a área em que se pega cada um fica maior. Os triângulos ao lado dos campos também crescem.",
+    "crumbs": [
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html#para-acompanhar-os-applets",
+    "href": "acessibilidade.html#para-acompanhar-os-applets",
+    "title": "Acessibilidade",
+    "section": "Para acompanhar os applets",
+    "text": "Para acompanhar os applets\n\n\n\n\n\n\n\nOpção\nO que muda\n\n\n\n\nMostrar a descrição em texto do que muda\nUm texto abaixo do applet diz o que está na figura. Quem usa leitor de tela já recebe esse texto, com ou sem a opção.\n\n\nReduzir movimento\nAs animações avançam em passos, sem movimento contínuo. Se o sistema já pede menos movimento, a opção começa marcada.",
+    "crumbs": [
+      "Acessibilidade"
+    ]
+  },
+  {
+    "objectID": "acessibilidade.html#para-ler",
+    "href": "acessibilidade.html#para-ler",
+    "title": "Acessibilidade",
+    "section": "Para ler",
+    "text": "Para ler\n\n\n\n\n\n\n\nOpção\nO que muda\n\n\n\n\nContraste alto\nTexto mais escuro e linhas mais grossas nos applets. Se o sistema já pede mais contraste, a opção começa marcada.\n\n\nMais espaço entre as linhas\nAumenta o espaço entre linhas, parágrafos e palavras.\n\n\nTamanho do texto\nAumenta o texto, os controles e os nomes nos applets.\n\n\n\nAs fórmulas são texto: o leitor de tela as lê, e elas acompanham o zoom do navegador.",
+    "crumbs": [
+      "Acessibilidade"
+    ]
+  }
+]
